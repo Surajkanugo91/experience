@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding in Zero Gravity | Suraj's Antigravity Journey</title>
+  <meta name="description" content="A modern showcase of my first experience using Antigravity, an advanced agentic AI coding assistant, featuring an interactive timeline, my contact info, and how to reach out to me.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body
+
+  <!-- Background Glowing Blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i data-lucide="orbit"></i></span>
+        <span class="logo-text">Suraj's <span class="gradient-text">AI Webpage</span></span>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#about" class="nav-link">About Me</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="admin.html" class="nav-link">Admin</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-secondary nav-btn">Let's Connect</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          <i data-lucide="menu" id="menuIcon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content">
+        <div class="badge">
+          <span class="badge-icon"><i data-lucide="sparkles"></i></span>
+          <span class="badge-text">First Encounter</span>
+        </div>
+        <h1 class="hero-title">
+          Coding in <br>
+          <span class="gradient-text animated-gradient">Zero Gravity</span>
+        </h1>
+        <p class="hero-subtitle">
+          My first journey using Antigravity—an advanced agentic AI coding assistant. Witnessing autonomous coding, real-time file system edits, and instant verification in a premium developer workspace.
+        </p>
+        <div class="hero-ctas">
+          <a href="#experience" class="btn btn-primary">
+            Explore My Experience
+            <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="#about" class="btn btn-tertiary">
+            About Me
+          </a>
+        </div>
+      </div>
+
+      <!-- Animated Hero Terminal Card -->
+      <div class="hero-visual">
+        <div class="terminal-card">
+          <div class="terminal-header">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title">antigravity --session init</span>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-line"><span class="t-prompt">$</span> antigravity create-app "portfolio-showcase"</div>
+            <div class="terminal-line t-info">[info] Spin up Agent: Antigravity v3.5-flash</div>
+            <div class="terminal-line t-info">[info] Initializing workspace configuration...</div>
+            <div class="terminal-line t-success"><span class="t-check"><i data-lucide="check-circle-2"></i></span> Created index.html</div>
+            <div class="terminal-line t-success"><span class="t-check"><i data-lucide="check-circle-2"></i></span> Generated styles.css with custom HSL palette</div>
+            <div class="terminal-line t-success"><span class="t-check"><i data-lucide="check-circle-2"></i></span> Integrated responsive glassmorphism</div>
+            <div class="terminal-line"><span class="t-prompt">$</span> npm run dev</div>
+            <div class="terminal-line t-warning">[dev] Server running on http://localhost:5173/</div>
+            <div class="terminal-line t-cursor">█</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience / Highlights Section -->
+    <section id="experience" class="section experience-section">
+      <div class="section-header">
+        <h2 class="section-title">The Antigravity Spark</h2>
+        <p class="section-subtitle">How a simple coding request turned into an automated workspace building and styling flow.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <div class="timeline-item scroll-reveal" style="--order: 1">
+          <div class="timeline-number">1</div>
+          <div class="timeline-content card">
+            <div class="card-icon"><i data-lucide="terminal"></i></div>
+            <h3 class="card-title">Initial Prompting</h3>
+            <p class="card-description">
+              It started with a single request inside the workspace: design a premium showcase webpage. I watched Antigravity receive my specifications, evaluate my environment (Windows, OneDrive Desktop), and outline a detailed implementation plan.
+            </p>
+            <div class="card-tag">Planning Mode</div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-item scroll-reveal" style="--order: 2">
+          <div class="timeline-number">2</div>
+          <div class="timeline-content card">
+            <div class="card-icon"><i data-lucide="cpu"></i></div>
+            <h3 class="card-title">Autonomous Building</h3>
+            <p class="card-description">
+              No manual boilerplate setup required. Antigravity automatically structured folders, wrote standard HTML elements, and constructed the CSS file with custom variables, avoiding third-party lock-ins and ensuring maximum performance.
+            </p>
+            <div class="card-tag">Code Execution</div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-item scroll-reveal" style="--order: 3">
+          <div class="timeline-number">3</div>
+          <div class="timeline-content card">
+            <div class="card-icon"><i data-lucide="palette"></i></div>
+            <h3 class="card-title">Premium Styling</h3>
+            <p class="card-description">
+              Instead of standard layout setups, Antigravity introduced rich aesthetics: custom gradient meshes, glassmorphic navigations, floating animations, and elegant typography matching the state-of-the-art Web Guidance guidelines.
+            </p>
+            <div class="card-tag">Visual polish</div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-item scroll-reveal" style="--order: 4">
+          <div class="timeline-number">4</div>
+          <div class="timeline-content card">
+            <div class="card-icon"><i data-lucide="shield-check"></i></div>
+            <h3 class="card-title">Verification</h3>
+            <p class="card-description">
+              Before finishing, the code is evaluated and organized. A detailed walkthrough describes every change, file link, and testing method, maintaining complete transparency over the entire workspace changes.
+            </p>
+            <div class="card-tag">Zero Errors</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about-section">
+      <div class="grid-container">
+        <div class="about-visual scroll-reveal">
+          <div class="profile-card">
+            <!-- Geometric Avatar Placeholder -->
+            <div class="avatar-glow">
+              <div class="avatar-inner">
+                <i data-lucide="user"></i>
+              </div>
+            </div>
+            <h3 class="profile-name">Suraj</h3>
+            <p class="profile-role">Tech Enthusiast & Developer</p>
+            <div class="profile-stats">
+              <div class="stat-item">
+                <span class="stat-val">1st</span>
+                <span class="stat-lbl">Antigravity Build</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">HTML/CSS</span>
+                <span class="stat-lbl">Pure Vanilla</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content scroll-reveal">
+          <div class="badge badge-teal">
+            <span class="badge-icon"><i data-lucide="user-check"></i></span>
+            <span class="badge-text">Profile</span>
+          </div>
+          <h2 class="section-title text-left">About Me</h2>
+          <p class="section-description">
+            Hi, I'm Suraj! I am a developer who loves building responsive, interactive, and visually stunning web applications. I explore cutting-edge technologies, automating development workflows, and experimenting with AI agents like Antigravity.
+          </p>
+          <p class="section-description">
+            My development philosophy focuses on speed, responsiveness, clean design architecture, and providing interfaces that feel alive.
+          </p>
+          
+          <div class="skills-container">
+            <h4 class="skills-title">Core Strengths</h4>
+            <div class="skills-grid">
+              <span class="skill-chip"><i data-lucide="code-2"></i> Frontend Dev</span>
+              <span class="skill-chip"><i data-lucide="layout"></i> UI/UX Design</span>
+              <span class="skill-chip"><i data-lucide="smartphone"></i> Responsive Web</span>
+              <span class="skill-chip"><i data-lucide="bot"></i> AI Prompting</span>
+              <span class="skill-chip"><i data-lucide="zap"></i> Performance Opt</span>
+              <span class="skill-chip"><i data-lucide="git-branch"></i> Git Versioning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="section-header">
+        <div class="badge badge-pink">
+          <span class="badge-icon"><i data-lucide="send"></i></span>
+          <span class="badge-text">Inquiries</span>
+        </div>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Have a project, a job opportunity, or just want to chat about agentic AI coding assistants? Send me a message!</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact details -->
+        <div class="contact-info-card scroll-reveal">
+          <h3 class="info-title">Contact Information</h3>
+          <p class="info-desc">Feel free to reach out directly through any of these channels.</p>
+          
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon"><i data-lucide="mail"></i></div>
+              <div class="info-details">
+                <span class="info-label">Email Me</span>
+                <a href="mailto:suraj@example.com" class="info-link">suraj.kanugo91@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i data-lucide="map-pin"></i></div>
+              <div class="info-details">
+                <span class="info-label">Location</span>
+                <span class="info-value">Floor 16, Balewadi High Street-2, Balewadi, Pune</span>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i data-lucide="linkedin"></i></div>
+              <div class="info-details">
+                <span class="info-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/suraj-kanugo91/" target="_blank" rel="noopener" class="info-link">linkedin.com/in/suraj</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i data-lucide="github"></i></div>
+              <div class="info-details">
+                <span class="info-label">GitHub</span>
+                <a href="https://github.com/Surajkanugo91" target="_blank" rel="noopener" class="info-link">github.com/suraj</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Glass Contact Form -->
+        <div class="contact-form-card scroll-reveal">
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="name" required placeholder=" " class="form-input">
+              <label for="name" class="form-label">Full Name</label>
+              <span class="form-line"></span>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" required placeholder=" " class="form-input">
+              <label for="email" class="form-label">Email Address</label>
+              <span class="form-line"></span>
+            </div>
+
+            <div class="form-group">
+              <textarea id="message" required placeholder=" " rows="5" class="form-input"></textarea>
+              <label for="message" class="form-label">Your Message</label>
+              <span class="form-line"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+              Send Message
+              <i data-lucide="send" class="btn-icon"></i>
+            </button>
+          </form>
+
+          <!-- Success Animation Message -->
+          <div class="form-success-state" id="successMessage" style="display: none;">
+            <div class="success-icon-wrapper">
+              <i data-lucide="check-check"></i>
+            </div>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for reaching out, Suraj will get back to you shortly.</p>
+            <button class="btn btn-secondary" id="resetFormBtn">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-icon"><i data-lucide="orbit"></i></span>
+          <span class="logo-text">Suraj's <span class="gradient-text">AI Webpage</span></span>
+        </a>
+        <p class="footer-slogan">Defying CSS boundaries and coding constraints.</p>
+      </div>
+      
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Suraj. Powered by Antigravity AI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Supabase JS Client CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- JS Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
